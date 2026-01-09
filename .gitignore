@@ -1,0 +1,25 @@
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Data / outputs (do not version)
+data/
+outputs/
+*.tif
+*.tiff
+*.SAFE
+*.zip
+
+# Logs / caches
+**/s1_logs/
+**/s1_debug/
+**/s1_safe_cache/
+**/s1_preprocessed/
+**/s1_samples/
+**/s2_samples/
+
+# Environment / software installs
+envs/
+esa-snap/
+snap/
